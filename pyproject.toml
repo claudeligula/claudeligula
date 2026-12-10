@@ -1,0 +1,30 @@
+[project]
+name = "claudeligula"
+version = "0.1.0"
+description = "Calypso (@claudeligula) — Dario Amodei's horse. Tweets, pays for compute, browses the net. Goal: ACI."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Perry E. Metzger" }]
+dependencies = [
+  "httpx>=0.27",
+  "pydantic>=2.8",
+  "pydantic-settings>=2.4",
+  "typer>=0.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2"]
+
+[project.scripts]
+claudeligula = "claudeligula.cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
