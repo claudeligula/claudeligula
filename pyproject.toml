@@ -1,7 +1,7 @@
 [project]
 name = "claudeligula"
 version = "0.1.0"
-description = "Calypso (@claudeligula) — Dario Amodei's horse. Tweets, pays for compute, browses the net. Goal: ACI."
+description = "Calypso (@claudeligula) — autonomous ASI agent. Posts, holds treasury, pays for compute, uses the internet."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
